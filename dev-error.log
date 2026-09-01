@@ -1,0 +1,154 @@
+⚠ The "middleware" file convention is deprecated. Please use "proxy" instead.
+
+  To migrate automatically, run:
+  npx @next/codemod@canary middleware-to-proxy .
+
+  Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+⨯ ./src/lib/db/prisma.ts:4:1
+Error: Export PrismaLibSQL doesn't exist in target module
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { createClient } [36mfrom[0m [32m"@libsql/client"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mPrismaLibSQL[0m } [36mfrom[0m [32m"@prisma/adapter-libsql"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m
+  [90m6 |[0m [36mimport[0m { [33mPrismaClient[0m } [36mfrom[0m [32m"@/generated/prisma/client"[0m;
+  [90m7 |[0m [36mimport[0m { dbEnv, isProduction } [36mfrom[0m [32m"@/lib/env"[0m;
+
+The export PrismaLibSQL was not found in module [project]/node_modules/@prisma/adapter-libsql/dist/index-node.mjs [app-rsc] (ecmascript).
+Did you mean to import PrismaLibSql?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/lib/db/prisma.ts
+    ./src/lib/auth/config.ts
+    ./src/lib/auth/session.ts
+    ./src/app/page.tsx
+
+
+⨯ ./src/lib/db/prisma.ts:4:1
+Error: Export PrismaLibSQL doesn't exist in target module
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { createClient } [36mfrom[0m [32m"@libsql/client"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mPrismaLibSQL[0m } [36mfrom[0m [32m"@prisma/adapter-libsql"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m
+  [90m6 |[0m [36mimport[0m { [33mPrismaClient[0m } [36mfrom[0m [32m"@/generated/prisma/client"[0m;
+  [90m7 |[0m [36mimport[0m { dbEnv, isProduction } [36mfrom[0m [32m"@/lib/env"[0m;
+
+The export PrismaLibSQL was not found in module [project]/node_modules/@prisma/adapter-libsql/dist/index-node.mjs [app-rsc] (ecmascript).
+Did you mean to import PrismaLibSql?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/lib/db/prisma.ts
+    ./src/lib/auth/config.ts
+    ./src/lib/auth/session.ts
+    ./src/app/page.tsx
+
+
+[browser] Uncaught Error: ./src/lib/db/prisma.ts:4:1
+Error: Export PrismaLibSQL doesn't exist in target module
+  2 |
+  3 | import { createClient } from "@libsql/client";
+> 4 | import { PrismaLibSQL } from "@prisma/adapter-libsql";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | import { PrismaClient } from "@/generated/prisma/client";
+  7 | import { dbEnv, isProduction } from "@/lib/env";
+
+The export PrismaLibSQL was not found in module [project]/node_modules/@prisma/adapter-libsql/dist/index-node.mjs [app-rsc] (ecmascript).
+Did you mean to import PrismaLibSql?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/lib/db/prisma.ts
+    ./src/lib/auth/config.ts
+    ./src/lib/auth/session.ts
+    ./src/app/page.tsx
+
+
+    at <unknown> (Error: ./src/lib/db/prisma.ts:4:1)
+    at <unknown> (Error: (./src/lib/db/prisma.ts:4:1)
+[browser] ./src/lib/db/prisma.ts:4:1
+Error: Export PrismaLibSQL doesn't exist in target module
+  2 |
+  3 | import { createClient } from "@libsql/client";
+> 4 | import { PrismaLibSQL } from "@prisma/adapter-libsql";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | import { PrismaClient } from "@/generated/prisma/client";
+  7 | import { dbEnv, isProduction } from "@/lib/env";
+
+The export PrismaLibSQL was not found in module [project]/node_modules/@prisma/adapter-libsql/dist/index-node.mjs [app-rsc] (ecmascript).
+Did you mean to import PrismaLibSql?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/lib/db/prisma.ts
+    ./src/lib/auth/config.ts
+    ./src/lib/auth/session.ts
+    ./src/app/page.tsx 
+[browser] ./src/lib/db/prisma.ts:4:1
+Error: Export PrismaLibSQL doesn't exist in target module
+  2 |
+  3 | import { createClient } from "@libsql/client";
+> 4 | import { PrismaLibSQL } from "@prisma/adapter-libsql";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | import { PrismaClient } from "@/generated/prisma/client";
+  7 | import { dbEnv, isProduction } from "@/lib/env";
+
+The export PrismaLibSQL was not found in module [project]/node_modules/@prisma/adapter-libsql/dist/index-node.mjs [app-rsc] (ecmascript).
+Did you mean to import PrismaLibSql?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/lib/db/prisma.ts
+    ./src/lib/auth/config.ts
+    ./src/lib/auth/session.ts
+    ./src/app/page.tsx 
+[browser] ./src/lib/db/prisma.ts:4:1
+Error: Export PrismaLibSQL doesn't exist in target module
+  2 |
+  3 | import { createClient } from "@libsql/client";
+> 4 | import { PrismaLibSQL } from "@prisma/adapter-libsql";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | import { PrismaClient } from "@/generated/prisma/client";
+  7 | import { dbEnv, isProduction } from "@/lib/env";
+
+The export PrismaLibSQL was not found in module [project]/node_modules/@prisma/adapter-libsql/dist/index-node.mjs [app-rsc] (ecmascript).
+Did you mean to import PrismaLibSql?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/lib/db/prisma.ts
+    ./src/lib/auth/config.ts
+    ./src/lib/auth/session.ts
+    ./src/app/page.tsx 
+[browser] ./src/lib/db/prisma.ts:4:1
+Error: Export PrismaLibSQL doesn't exist in target module
+  2 |
+  3 | import { createClient } from "@libsql/client";
+> 4 | import { PrismaLibSQL } from "@prisma/adapter-libsql";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | import { PrismaClient } from "@/generated/prisma/client";
+  7 | import { dbEnv, isProduction } from "@/lib/env";
+
+The export PrismaLibSQL was not found in module [project]/node_modules/@prisma/adapter-libsql/dist/index-node.mjs [app-rsc] (ecmascript).
+Did you mean to import PrismaLibSql?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/lib/db/prisma.ts
+    ./src/lib/auth/config.ts
+    ./src/lib/auth/session.ts
+    ./src/app/page.tsx 

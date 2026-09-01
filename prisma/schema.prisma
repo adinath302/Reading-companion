@@ -11,12 +11,10 @@
 generator client {
   provider        = "prisma-client"
   output          = "../src/generated/prisma"
-  previewFeatures = ["postgresqlExtensions"]
 }
 
 datasource db {
-  provider   = "postgresql"
-  extensions = [vector]
+  provider = "sqlite"
 }
 
 // ─────────────────────────────────────────────────────────────
@@ -265,9 +263,9 @@ model BookChunk {
   endPageNumber Int
   approxTokens  Int
 
-  /// pgvector column. Dimension must match EMBEDDING_DIMENSIONS; changing
-  /// either requires a migration and a full re-embed.
-  embedding Unsupported("vector(1536)")?
+  /// Embedding as JSON-serialized array. pgvector column for PostgreSQL;
+  /// stored as String for SQLite dev compatibility.
+  embedding String?
 
   createdAt DateTime @default(now())
 
