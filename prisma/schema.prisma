@@ -65,6 +65,7 @@ model Account {
   userId                String
   accountId             String
   providerId            String
+  issuer                String?
   accessToken           String?
   refreshToken          String?
   accessTokenExpiresAt  DateTime?

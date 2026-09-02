@@ -15,7 +15,7 @@ export async function getSession() {
   const cookieStore = await cookies();
 
   // Build a fake request so better-auth can parse the session cookie
-  const url = new URL("/api/auth/session", process.env.APP_URL ?? "http://localhost:3000");
+  const url = new URL("/api/auth/get-session", process.env.APP_URL ?? "http://localhost:3000");
   const cookieHeader = cookieStore
     .getAll()
     .map((c) => `${c.name}=${c.value}`)

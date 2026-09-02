@@ -9,6 +9,36 @@ export type AuthFormState = {
   error: string;
 } | null;
 
+function setCookiesFromResponse(
+  response: Response,
+  cookieStore: Awaited<ReturnType<typeof cookies>>,
+) {
+  const setCookie = response.headers.get("set-cookie");
+  if (!setCookie) return;
+
+  const parts = setCookie.split(/,(?=\s*\w+=)/);
+  for (const part of parts) {
+    const [nameValue, ...attrParts] = part.split(";");
+    const eqIdx = nameValue.indexOf("=");
+    if (eqIdx <= 0) continue;
+
+    const cName = nameValue.substring(0, eqIdx).trim();
+    const cValue = nameValue.substring(eqIdx + 1).trim();
+
+    const opts: { path: string; httpOnly?: boolean; secure?: boolean; sameSite?: "lax" | "strict" | "none" } = { path: "/" };
+    for (const attr of attrParts) {
+      const trimmed = attr.trim().toLowerCase();
+      if (trimmed === "httponly") opts.httpOnly = true;
+      if (trimmed === "secure") opts.secure = true;
+      if (trimmed.startsWith("samesite=")) {
+        opts.sameSite = trimmed.split("=")[1] as "lax" | "strict" | "none";
+      }
+    }
+
+    cookieStore.set(cName, cValue, opts);
+  }
+}
+
 export async function signUpAction(
   _prev: AuthFormState,
   formData: FormData,
@@ -34,23 +64,13 @@ export async function signUpAction(
   });
 
   const response = await auth.handler(request);
-  const data = await response.json();
 
-  if (!response.ok || data?.error) {
+  if (!response.ok) {
+    const data = await response.json().catch(() => ({}));
     return { error: data?.error?.message ?? data?.message ?? "Could not create account" };
   }
 
-  // Set session cookies from the auth response
-  const setCookie = response.headers.get("set-cookie");
-  if (setCookie) {
-    const cookieParts = setCookie.split(",");
-    for (const part of cookieParts) {
-      const [nameVal] = part.split(";");
-      const [cookieName, ...valueParts] = nameVal.trim().split("=");
-      cookieStore.set(cookieName, valueParts.join("="), { path: "/" });
-    }
-  }
-
+  setCookiesFromResponse(response, cookieStore);
   redirect("/library");
 }
 
@@ -77,22 +97,12 @@ export async function signInAction(
   });
 
   const response = await auth.handler(request);
-  const data = await response.json();
 
-  if (!response.ok || data?.error) {
+  if (!response.ok) {
+    const data = await response.json().catch(() => ({}));
     return { error: data?.error?.message ?? data?.message ?? "Invalid email or password" };
   }
 
-  // Set session cookies from the auth response
-  const setCookie = response.headers.get("set-cookie");
-  if (setCookie) {
-    const cookieParts = setCookie.split(",");
-    for (const part of cookieParts) {
-      const [nameVal] = part.split(";");
-      const [cookieName, ...valueParts] = nameVal.trim().split("=");
-      cookieStore.set(cookieName, valueParts.join("="), { path: "/" });
-    }
-  }
-
+  setCookiesFromResponse(response, cookieStore);
   redirect("/library");
 }

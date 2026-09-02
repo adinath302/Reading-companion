@@ -1,6 +1,6 @@
 import { redirect } from "next/navigation";
 
-import { getSession } from "@/lib/auth";
+import { getSession } from "@/lib/auth/session";
 import { MobileLayout } from "@/components/mobile-layout";
 
 export default async function MainLayout({
@@ -11,9 +11,5 @@ export default async function MainLayout({
   const session = await getSession();
   if (!session) redirect("/sign-in");
 
-  return (
-    <MobileLayout userName={session.user.name}>
-      {children}
-    </MobileLayout>
-  );
+  return <MobileLayout userName={session.user.name}>{children}</MobileLayout>;
 }
