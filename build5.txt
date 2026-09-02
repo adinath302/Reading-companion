@@ -1,0 +1,54 @@
+﻿
+> reading-companion@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.3.3 (Turbopack)
+- Environments: .env
+Γ£ô Running next.config.ts took 50ms
+
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 11.8s
+  Running TypeScript ...
+  Finished TypeScript in 9.9s ...
+  Collecting page data using 15 workers ...
+  Generating static pages using 15 workers (0/22) ...
+  Generating static pages using 15 workers (5/22) 
+  Generating static pages using 15 workers (10/22) 
+  Generating static pages using 15 workers (16/22) 
+Γ£ô Generating static pages using 15 workers (22/22) in 952ms
+  Finalizing page optimization ...
+
+Route (app)
+Γöî ╞Æ /
+Γö£ Γùï /_not-found
+Γö£ ╞Æ /api/ai/ask
+Γö£ ╞Æ /api/auth/[...all]
+Γö£ ╞Æ /api/books
+Γö£ ╞Æ /api/books/[id]
+Γö£ ╞Æ /api/books/[id]/highlights
+Γö£ ╞Æ /api/books/[id]/pages/[page]
+Γö£ ╞Æ /api/books/[id]/progress
+Γö£ ╞Æ /api/books/[id]/search
+Γö£ ╞Æ /api/books/upload
+Γö£ ╞Æ /api/conversations/[id]
+Γö£ ╞Æ /api/goals
+Γö£ ╞Æ /api/jobs/run
+Γö£ ╞Æ /api/reading-stats
+Γö£ ╞Æ /api/settings
+Γö£ ╞Æ /api/vocabulary
+Γö£ ╞Æ /api/voice/speak
+Γö£ ╞Æ /api/voice/transcribe
+Γö£ ╞Æ /goals
+Γö£ ╞Æ /library
+Γö£ Γùï /offline
+Γö£ ╞Æ /reader/[id]
+Γö£ ╞Æ /settings
+Γö£ Γùï /sign-in
+Γö£ Γùï /sign-up
+Γö£ ╞Æ /stats
+Γöö ╞Æ /vocabulary
+
+
+Γùï  (Static)   prerendered as static content
+╞Æ  (Dynamic)  server-rendered on demand
+

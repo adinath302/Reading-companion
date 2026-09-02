@@ -1,0 +1,111 @@
+
+> reading-companion@0.1.0 dev
+> next dev
+
+▲ Next.js 16.3.3 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.56.19:3000
+- Environments: .env
+✓ Ready in 1625ms
+✓ Running next.config.ts took 92ms
+
+○ Compiling /sign-up ...
+ GET /sign-up 200 in 10.9s (next.js: 10.4s, application-code: 476ms)
+prisma:error 
+Invalid `db[model].create()` invocation in
+C:\Code\reading-companion\.next\dev\server\chunks\[root-of-the-server]__05z4tv9._.js:243:44
+
+  240 return {
+  241     async create ({ model, data: values, select }) {
+  242         if (!db[model]) throw new __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$better$2d$auth$2f$core$2f$dist$2f$error$2f$index$2e$mjs__$5b$app$2d$route$5d$__$28$ecmascript$29$__$3c$locals$3e$__["BetterAuthError"](`Model ${model} does not exist in the database. If you haven't generated the Prisma client, you need to run 'npx prisma generate'`);
+→ 243         return await db[model].create({
+                data: {
+                  issuer: "local:credential",
+                  ~~~~~~
+                  accountId: "joe8atMehTIESs7b8VBXkR0QSzLesIN3",
+                  providerId: "credential",
+                  userId: "joe8atMehTIESs7b8VBXkR0QSzLesIN3",
+                  password: "490b90a2aaedc1c36b9c97e104d3ddd0:b5a829a2cf1390ec296cb9a577efeca1b5843b82a4d2bf4551d19a13c5c3e609cdccf949bbdb8378dfcc447eb988f2edf74306af6156c41aad1648818345513d",
+                  createdAt: new Date("2026-09-02T15:53:03.049Z"),
+                  updatedAt: new Date("2026-09-02T15:53:03.049Z"),
+                  id: "YZZMnHyUvc0W8dX5ti83CAq4F6ZXsQXa",
+              ?   accessToken?: String | Null,
+              ?   refreshToken?: String | Null,
+              ?   accessTokenExpiresAt?: DateTime | Null,
+              ?   refreshTokenExpiresAt?: DateTime | Null,
+              ?   scope?: String | Null,
+              ?   idToken?: String | Null
+                },
+                select: undefined
+              })
+
+Unknown argument `issuer`. Available options are marked with ?.
+[2m2026-09-02T15:53:03.073Z[0m [31mERROR[0m [1m[Better Auth]:[0m 
+Invalid `db[model].create()` invocation in
+C:\Code\reading-companion\.next\dev\server\chunks\[root-of-the-server]__05z4tv9._.js:243:44
+
+  240 return {
+  241     async create ({ model, data: values, select }) {
+  242         if (!db[model]) throw new __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$better$2d$auth$2f$core$2f$dist$2f$error$2f$index$2e$mjs__$5b$app$2d$route$5d$__$28$ecmascript$29$__$3c$locals$3e$__["BetterAuthError"](`Model ${model} does not exist in the database. If you haven't generated the Prisma client, you need to run 'npx prisma generate'`);
+→ 243         return await db[model].create({
+                data: {
+                  issuer: "local:credential",
+                  ~~~~~~
+                  accountId: "joe8atMehTIESs7b8VBXkR0QSzLesIN3",
+                  providerId: "credential",
+                  userId: "joe8atMehTIESs7b8VBXkR0QSzLesIN3",
+                  password: "490b90a2aaedc1c36b9c97e104d3ddd0:b5a829a2cf1390ec296cb9a577efeca1b5843b82a4d2bf4551d19a13c5c3e609cdccf949bbdb8378dfcc447eb988f2edf74306af6156c41aad1648818345513d",
+                  createdAt: new Date("2026-09-02T15:53:03.049Z"),
+                  updatedAt: new Date("2026-09-02T15:53:03.049Z"),
+                  id: "YZZMnHyUvc0W8dX5ti83CAq4F6ZXsQXa",
+              ?   accessToken?: String | Null,
+              ?   refreshToken?: String | Null,
+              ?   accessTokenExpiresAt?: DateTime | Null,
+              ?   refreshTokenExpiresAt?: DateTime | Null,
+              ?   scope?: String | Null,
+              ?   idToken?: String | Null
+                },
+                select: undefined
+              })
+
+Unknown argument `issuer`. Available options are marked with ?.
+# SERVER_ERROR:  Error [PrismaClientValidationError]: 
+Invalid `db[model].create()` invocation in
+C:\Code\reading-companion\.next\dev\server\chunks\[root-of-the-server]__05z4tv9._.js:243:44
+
+  240 return {
+  241     async create ({ model, data: values, select }) {
+  242         if (!db[model]) throw new __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$better$2d$auth$2f$core$2f$dist$2f$error$2f$index$2e$mjs__$5b$app$2d$route$5d$__$28$ecmascript$29$__$3c$locals$3e$__["BetterAuthError"](`Model ${model} does not exist in the database. If you haven't generated the Prisma client, you need to run 'npx prisma generate'`);
+→ 243         return await db[model].create({
+                data: {
+                  issuer: "local:credential",
+                  ~~~~~~
+                  accountId: "joe8atMehTIESs7b8VBXkR0QSzLesIN3",
+                  providerId: "credential",
+                  userId: "joe8atMehTIESs7b8VBXkR0QSzLesIN3",
+                  password: "490b90a2aaedc1c36b9c97e104d3ddd0:b5a829a2cf1390ec296cb9a577efeca1b5843b82a4d2bf4551d19a13c5c3e609cdccf949bbdb8378dfcc447eb988f2edf74306af6156c41aad1648818345513d",
+                  createdAt: new Date("2026-09-02T15:53:03.049Z"),
+                  updatedAt: new Date("2026-09-02T15:53:03.049Z"),
+                  id: "YZZMnHyUvc0W8dX5ti83CAq4F6ZXsQXa",
+              ?   accessToken?: String | Null,
+              ?   refreshToken?: String | Null,
+              ?   accessTokenExpiresAt?: DateTime | Null,
+              ?   refreshTokenExpiresAt?: DateTime | Null,
+              ?   scope?: String | Null,
+              ?   idToken?: String | Null
+                },
+                select: undefined
+              })
+
+Unknown argument `issuer`. Available options are marked with ?.
+    at ignore-listed frames {
+  clientVersion: '7.10.0'
+}
+ POST /api/auth/sign-up/email 500 in 5.2s (next.js: 3.7s, application-code: 1500ms)
+ GET /sign-up 200 in 804ms (next.js: 140ms, application-code: 664ms)
+ GET /sign-up 200 in 378ms (next.js: 108ms, application-code: 270ms)
+ GET /sign-up 200 in 416ms (next.js: 160ms, application-code: 256ms)
+ GET /sign-up 200 in 522ms (next.js: 92ms, application-code: 430ms)
+ POST /sign-up 200 in 985ms (next.js: 128ms, application-code: 857ms)
+  └─ ƒ signUpAction(null, {}) in 124ms src/app/(auth)/actions.ts
+ GET /sign-up 200 in 108ms (next.js: 41ms, application-code: 67ms)

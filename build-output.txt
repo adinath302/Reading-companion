@@ -1,0 +1,122 @@
+﻿
+> reading-companion@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.3.3 (Turbopack)
+- Environments: .env
+Γ£ô Running next.config.ts took 37ms
+
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 4.6s
+  Running TypeScript ...
+  Finished TypeScript in 26.9s ...
+  Collecting page data using 15 workers ...
+  Generating static pages using 15 workers (0/22) ...
+node.exe : Γ¿» useSearchParams() should be wrapped in a suspense boundary at page "/sign-in". Read more: 
+https://nextjs.org/docs/messages/missing-suspense-with-csr-bailout
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\npm-global/node_modules/npm/ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Γ¿» useSearchPa...ith-csr-bailout:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    at Object.X (C:\Code\reading-companion\.next\server\chunks\ssr\node_modules_next_0x3i8za._.js:2:3038)
+    at q (C:\Code\reading-companion\.next\server\chunks\ssr\node_modules_next_0x3i8za._.js:1:9742)
+    at C:\Code\reading-companion\.next\server\chunks\ssr\src_app_(auth)_sign-in_page_tsx_1j4-gxo._.js:1:222
+    at al 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:85944)
+    at ac 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:87760)
+    at ah 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:109623)
+    at af 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:106940)
+    at au 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:86296)
+    at ac 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:87805)
+    at ac 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:106280)
+    at ah 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:109623)
+    at af 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:106940)
+    at aS 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:114685)
+    at ap 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:111684)
+    at ah 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:109897)
+    at af 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:106940)
+    at ac 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:100962)
+    at ah 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:109623)
+    at af 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:106940)
+    at ac 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:105898)
+    at ah 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:109623)
+    at af 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:106940)
+    at au 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:86296)
+    at ac 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:87805)
+    at ah 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:109623)
+    at af 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:106940)
+    at aS 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:114685)
+    at ap 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:111684)
+    at ah 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:109897)
+    at af 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:106940)
+    at ac 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:87724)
+    at ah 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:109623)
+    at af 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:106940)
+    at au 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:86296)
+    at ac 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:87805)
+    at ah 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:109623)
+    at af 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:106940)
+    at ac 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:100962)
+    at ah 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:109623)
+    at af 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:106940)
+    at au 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:86296)
+    at ac 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:87805)
+    at ah 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:109623)
+    at af 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:106940)
+    at ac 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:100962)
+    at ah 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:109623)
+    at af 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:106940)
+    at au 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:86296)
+    at ac 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:87805)
+    at ah 
+(C:\Code\reading-companion\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:109623)
+Error occurred prerendering page "/sign-in". Read more: https://nextjs.org/docs/messages/prerender-error
+Export encountered an error on /(auth)/sign-in/page: /sign-in, exiting the build.
+Γ¿» Next.js build worker exited with code: 1 and signal: null

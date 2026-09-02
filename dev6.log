@@ -1,0 +1,17 @@
+
+> reading-companion@0.1.0 dev
+> next dev
+
+▲ Next.js 16.3.3 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.56.19:3000
+- Environments: .env
+✓ Ready in 1619ms
+✓ Running next.config.ts took 99ms
+
+○ Compiling /sign-up ...
+ GET /sign-up 200 in 27.3s (next.js: 24.6s, application-code: 2.7s)
+○ Compiling /api/auth/[...all] ...
+ POST /api/auth/sign-up/email 200 in 13.6s (next.js: 9.6s, application-code: 4.0s)
+ GET /sign-up 200 in 509ms (next.js: 147ms, application-code: 362ms)
+ GET /sign-in 200 in 3.6s (next.js: 3.3s, application-code: 321ms)

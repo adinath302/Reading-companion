@@ -13,3 +13,6 @@
  POST /sign-in?callbackUrl=%2Fcreate-post 500 in 309ms (next.js: 135ms, proxy.ts: 95ms, application-code: 79ms)
  POST /sign-in?callbackUrl=%2Fcreate-post 500 in 275ms (next.js: 116ms, proxy.ts: 65ms, application-code: 94ms)
  POST /sign-in?callbackUrl=%2Fcreate-post 500 in 439ms (next.js: 103ms, proxy.ts: 280ms, application-code: 57ms)
+ POST /sign-in?callbackUrl=%2Fcreate-post 500 in 944ms (next.js: 375ms, proxy.ts: 373ms, application-code: 196ms)
+ POST /sign-in?callbackUrl=%2Fcreate-post 500 in 255ms (next.js: 53ms, proxy.ts: 100ms, application-code: 102ms)
+ POST /sign-in?callbackUrl=%2Fcreate-post 500 in 307ms (next.js: 76ms, proxy.ts: 150ms, application-code: 81ms)
