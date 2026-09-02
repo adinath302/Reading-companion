@@ -5,6 +5,8 @@ import { redirect } from "next/navigation";
 
 import { getAuth } from "@/lib/auth/config";
 
+const AUTH_URL = process.env.BETTER_AUTH_URL ?? "http://localhost:3000";
+
 export type AuthFormState = {
   error: string;
 } | null;
@@ -39,6 +41,22 @@ function setCookiesFromResponse(
   }
 }
 
+function authRequest(path: string, body: Record<string, string>, cookieHeader: string) {
+  const auth = getAuth();
+  const url = new URL(path, AUTH_URL);
+  const request = new Request(url, {
+    method: "POST",
+    headers: {
+      "content-type": "application/json",
+      cookie: cookieHeader,
+      origin: AUTH_URL,
+      "x-forwarded-for": "127.0.0.1",
+    },
+    body: JSON.stringify(body),
+  });
+  return auth.handler(request);
+}
+
 export async function signUpAction(
   _prev: AuthFormState,
   formData: FormData,
@@ -51,19 +69,8 @@ export async function signUpAction(
   if (!email || !email.includes("@")) return { error: "Please enter a valid email" };
   if (password.length < 8) return { error: "Password must be at least 8 characters" };
 
-  const auth = getAuth();
   const cookieStore = await cookies();
-
-  const request = new Request("http://localhost/api/auth/sign-up/email", {
-    method: "POST",
-    headers: {
-      "content-type": "application/json",
-      cookie: cookieStore.toString(),
-    },
-    body: JSON.stringify({ name, email, password }),
-  });
-
-  const response = await auth.handler(request);
+  const response = await authRequest("/api/auth/sign-up/email", { name, email, password }, cookieStore.toString());
 
   if (!response.ok) {
     const data = await response.json().catch(() => ({}));
@@ -84,19 +91,8 @@ export async function signInAction(
   if (!email || !email.includes("@")) return { error: "Please enter a valid email" };
   if (!password) return { error: "Password is required" };
 
-  const auth = getAuth();
   const cookieStore = await cookies();
-
-  const request = new Request("http://localhost/api/auth/sign-in/email", {
-    method: "POST",
-    headers: {
-      "content-type": "application/json",
-      cookie: cookieStore.toString(),
-    },
-    body: JSON.stringify({ email, password }),
-  });
-
-  const response = await auth.handler(request);
+  const response = await authRequest("/api/auth/sign-in/email", { email, password }, cookieStore.toString());
 
   if (!response.ok) {
     const data = await response.json().catch(() => ({}));
