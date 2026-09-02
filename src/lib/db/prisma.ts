@@ -1,7 +1,6 @@
 import "server-only";
 
-import { createClient } from "@libsql/client";
-import { PrismaLibSQL } from "@prisma/adapter-libsql";
+import { PrismaLibSql } from "@prisma/adapter-libsql";
 
 import { PrismaClient } from "@/generated/prisma/client";
 import { dbEnv, isProduction } from "@/lib/env";
@@ -14,10 +13,7 @@ import { dbEnv, isProduction } from "@/lib/env";
  */
 
 function createClient_(): PrismaClient {
-  const libsql = createClient({
-    url: dbEnv().DATABASE_URL,
-  });
-  const adapter = new PrismaLibSQL(libsql);
+  const adapter = new PrismaLibSql({ url: dbEnv().DATABASE_URL });
 
   return new PrismaClient({
     adapter,

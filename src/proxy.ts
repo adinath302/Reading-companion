@@ -1,12 +1,12 @@
 import { type NextRequest, NextResponse } from "next/server";
 
 /**
- * Middleware that checks for an authenticated session.
+ * Proxy that checks for an authenticated session.
  *
- * Better Auth uses cookie-based sessions. The middleware checks for the
+ * Better Auth uses cookie-based sessions. The proxy checks for the
  * session cookie and redirects unauthenticated users to the sign-in page.
  */
-export function middleware(request: NextRequest) {
+export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
   // Public paths that don't require authentication
@@ -38,11 +38,6 @@ export function middleware(request: NextRequest) {
 
 export const config = {
   matcher: [
-    /*
-     * Match all request paths except:
-     * - _next/static, _next/image, favicon.ico, public files
-     * - api/auth (handled by better-auth)
-     */
-    "/((?!_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*)",
+    "/((?!_next/static|_next/image|favicon.ico|manifest\\.json|sw\\.js|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*)",
   ],
 };

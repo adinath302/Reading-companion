@@ -45,7 +45,7 @@ export async function GET(
     const results = await prisma.page.findMany({
       where: {
         bookId: id,
-        text: { contains: query, mode: "insensitive" },
+        text: { contains: query },
       },
       select: {
         id: true,
@@ -60,7 +60,7 @@ export async function GET(
     const chunkResults = await prisma.bookChunk.findMany({
       where: {
         bookId: id,
-        content: { contains: query, mode: "insensitive" },
+        content: { contains: query },
       },
       select: {
         id: true,
